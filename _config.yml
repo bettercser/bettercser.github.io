@@ -1,0 +1,6 @@
+title: 日子手记
+author: bettercser
+lang: zh-CN
+timezone: Asia/Shanghai
+permalink: /notes/:year/:month/:day/:title/
+exclude: [README.md]

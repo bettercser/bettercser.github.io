@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<h1>生活手记<span>。</span></h1>
+<p class="intro">记下平常日子里，想要留住的片刻。</p>
+<section aria-label="文章列表">{% for post in site.posts %}
+<a class="entry" href="{{ post.url | relative_url }}"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time><strong>{{ post.title | escape }}</strong><span aria-hidden="true">↗</span></a>
+{% endfor %}</section>
